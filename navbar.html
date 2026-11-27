@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        header{
+            position: fixed;
+            top: 0px;
+            width: 100%;
+            height: 120px;
+            background-color: rgb(16, 209, 135);
+            align-content: center;
+            justify-items: center;
+            box-shadow: 0px 0px 30px 10px black;
+            filter: opacity(0.75);
+        }
+        nav{
+            width: 90%;
+            height: 90%;
+            /* background-color: antiquewhite; */
+            padding: 10px;
+            box-sizing: border-box;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+        nav .links{
+            display: flex;
+            width: 40%;
+            justify-content: space-evenly;
+        }
+        .links span a{
+            text-decoration: none;
+            color: black;
+        }
+        .name h2{
+            font-size: 3em;
+            font-weight: 900;
+            color: blue;
+        }
+        .links span {
+            font-size: 20px;
+            font-weight: 900;
+        }
+        .links span:hover {
+            font-size: 20px;
+            font-weight: 900;
+            transform: translateY(5px);
+        }
+        .links span a {
+            padding: 8px;
+        }
+        .links span:hover a {
+            color: blue;
+            border-bottom: 3px solid blue;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="name">
+                <h2>Abdul Ahad</h2>
+            </div>
+            <div class="links">
+                <span><a href="#">Home</a></span>
+                <span><a href="">About</a></span>
+                <span><a href="">Contact</a></span>
+            </div>
+        </nav>
+    </header>
+</body>
+</html>
