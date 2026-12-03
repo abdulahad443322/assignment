@@ -1,0 +1,93 @@
+* {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial;
+            background: #eeeeee;
+            margin: 0;
+        }
+
+        header {
+            background-color: #173b70;
+            ;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1,
+        h2,
+        h3 {
+            color: navy;
+        }
+
+        header h1 {
+            color: white;
+        }
+
+        nav {
+            background: black;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .container {
+            width: 90%;
+            margin: 20px auto;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border: 1px solid gray;
+            border-radius: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            border: 1px solid black;
+            padding: 8px;
+        }
+
+        th {
+            background: navy;
+            color: white;
+        }
+
+        input,
+        select,
+        textarea {
+            padding: 7px;
+            margin: 5px 0 12px;
+        }
+
+        .button {
+            background: navy;
+            color: white;
+            padding: 10px;
+            border: none;
+        }
+
+        footer {
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Full Stack Course</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Full Stack Development Course</h1>
+        <p>Learn how to create websites</p>
+        <p style="background: orange; color: black;">Course Code: WT-101</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#media">Media</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#register">Register</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- TASK 1 -->
+        <div class="card" id="about">
+            <h2>About Full Stack Development</h2>
+            <h3>What is Full Stack Development?</h3>
+            <p>Full Stack Development means creating both the frontend and backend of a website. It also includes a
+                database.</p>
+
+            <h3>Frontend</h3>
+            <p>Frontend is the part of a website that users see. HTML, CSS and JavaScript are used for frontend
+                development.</p>
+
+            <h3>Backend and Database</h3>
+            <p>Backend handles the work behind a website. A database stores information such as users and records.</p>
+
+            <h3>Importance of This Course</h3>
+            <p>This course helps students learn how websites are created and improves programming skills.</p>
+
+            <h3>Course Roadmap</h3>
+            <p>We will learn HTML, CSS, JavaScript, Backend and Database.</p>
+
+            <hr>
+            <p><strong>Important:</strong> Practice is necessary.</p>
+            <p><i>Learn step by step.</i></p>
+            <p><mark>Start with HTML5.</mark></p>
+            <p><small>This is small text.</small></p>
+            <p><del>Old course name</del> <ins>New course name</ins></p>
+            <p>First line<br>Second line</p>
+
+            <h3>Block Elements</h3>
+            <div>This is a div element.</div>
+            <p>This is a paragraph element.</p>
+
+            <h3>Inline Elements</h3>
+            <p>This is <span>span</span>, <a href="#register">a link</a> and <strong>strong text</strong>.</p>
+        </div>
+
+        <!-- TASK 2 -->
+        <div class="card" id="media">
+            <h2>Media</h2>
+            <h3>Image</h3>
+            <img src="https://images.unsplash.com/photo-1619410283995-43d9134e7656?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Full Stack Development banner"
+                width="400" height="250">
+
+            <h3>Learning source</h3>
+            <iframe width="400" height="250" src="https://www.youtube.com/embed/tVzUXW6siu0?si=tmngIpt1XBEpNvUS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            
+            <h3>Video</h3>
+            <video width="400" controls src="https://www.pexels.com/download/video/7989695/">
+            </video>
+            
+            <h3>Audio</h3>
+            <audio controls>
+                <source src="audio.mp3"
+                    type="audio/mpeg">
+            </audio>
+            <p>Email: <a href="mailto:abdulahad443322@example.com">abdulahad443322@example.com</a></p>
+        </div>
+
+        <!-- TASK 3 -->
+        <div class="card" id="roadmap">
+            <h2>Course Roadmap</h2>
+            <h3>Learning Steps</h3>
+            <ol>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Backend</li>
+                <li>Database</li>
+            </ol>
+
+            <h3>Tools and Technologies</h3>
+            <ul>
+                <li>Visual Studio Code</li>
+                <li>HTML and CSS</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>MySQL</li>
+            </ul>
+
+            <h3>Definitions</h3>
+            <dl>
+                <dt>Frontend</dt>
+                <dd>The part of a website users can see.</dd>
+                <dt>Backend</dt>
+                <dd>The part that works behind the website.</dd>
+                <dt>Database</dt>
+                <dd>It stores website information.</dd>
+            </dl>
+
+            <h3>Weekly Schedule</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Week</th>
+                        <th>Topic</th>
+                        <th>Practical</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>HTML</td>
+                        <td>Create a webpage</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>CSS</td>
+                        <td>Design a webpage</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2">3-4</td>
+                        <td>JavaScript</td>
+                        <td>Add interaction</td>
+                    </tr>
+                    <tr>
+                        <td>Backend</td>
+                        <td>Create server functions</td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">Final Project</td>
+                        <td>Create a website</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- TASK 4 -->
+        <div class="card" id="register">
+            <h2>Student Registration Form</h2>
+            <form>
+                <label for="code">Course Code:</label><br>
+                <input type="text" id="code" value="WT-101" readonly><br>
+
+                <label for="fee">Registration Fee:</label><br>
+                <input type="text" id="fee" value="5000 PKR" disabled><br>
+
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" minlength="3" maxlength="50" required><br>
+
+                <label for="password">Password:</label><br>
+                <input type="password" id="password" minlength="6" required><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" required><br>
+
+                <label for="date">Start Date:</label><br>
+                <input type="date" id="date" min="2026-12-03" max="2027-12-31"><br>
+
+                <label for="time">Class Time:</label><br>
+                <input type="time" id="time"><br>
+
+                <label for="age">Age:</label><br>
+                <input type="number" id="age" min="16" max="60"><br>
+
+                <label for="url">Portfolio URL:</label><br>
+                <input type="url" id="url"><br>
+
+                <label for="color">Theme Color:</label><br>
+                <input type="color" id="color"><br>
+
+                <label for="skill">Skill Level:</label><br>
+                <input type="range" id="skill" min="1" max="10"><br>
+
+                <label for="file">Upload ID:</label><br>
+                <input type="file" id="file"><br>
+
+                <p>Class Mode:</p>
+                <input type="radio" id="campus" name="mode" checked>
+                <label for="campus">On Campus</label>
+                <input type="radio" id="online" name="mode">
+                <label for="online">Online</label>
+
+                <p>Interests:</p>
+                <input type="checkbox" id="frontend" checked>
+                <label for="frontend">Frontend</label>
+                <input type="checkbox" id="backend">
+                <label for="backend">Backend</label><br><br>
+
+                <label for="track">Select Track:</label><br>
+                <select id="track">
+                    <option selected>Full Stack</option>
+                    <option>Frontend</option>
+                    <option>Backend</option>
+                </select><br>
+
+                <label for="bio">Short Bio:</label><br>
+                <textarea id="bio" maxlength="200" rows="4"></textarea><br><br>
+
+                <button class="button" type="submit">Submit</button>
+                <button class="button" type="reset">Reset</button>
+            </form>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Web Technologies - Practical Assignment 01</p>
+    </footer>
+
+</body>
+
+</html>
